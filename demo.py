@@ -12,6 +12,7 @@ from config import settings
 async def test_ollama_connection():
     """Test connection to Ollama"""
     print("🔍 Testing Ollama connection...")
+    # CodeRabbit test: This is a test comment to verify the installation
     
     try:
         async with OllamaClient() as client:

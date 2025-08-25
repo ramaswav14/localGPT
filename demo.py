@@ -125,7 +125,13 @@ async def main():
     """Main demo function"""
     print("🚀 LocalGPT Demo - Testing System Functionality")
     print("=" * 50)
-    
+    print("🔍 Testing Ollama connection...")
+    print("=" * 50)
+    print("🔍 Testing model configuration...")
+    print("=" * 50)
+    print("🔍 Testing text generation...")
+    print("=" * 50)
+    print("🔍 Testing chat functionality...")
     tests = [
         ("Ollama Connection", test_ollama_connection),
         ("Model Configuration", test_model_configuration),

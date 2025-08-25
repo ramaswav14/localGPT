@@ -1,0 +1,46 @@
+# CodeRabbit Configuration
+# This file configures how CodeRabbit analyzes your code
+
+# Repository settings
+repository:
+  # Enable/disable CodeRabbit for this repository
+  enabled: true
+  
+  # Specify which files to analyze (default: all)
+  include:
+    - "**/*.py"
+    - "**/*.js"
+    - "**/*.ts"
+    - "**/*.html"
+    - "**/*.css"
+  
+  # Exclude certain files/directories
+  exclude:
+    - "**/node_modules/**"
+    - "**/__pycache__/**"
+    - "**/*.pyc"
+    - ".git/**"
+
+# Review settings
+review:
+  # Enable automatic review comments
+  auto_review: true
+  
+  # Review depth (basic, detailed, comprehensive)
+  depth: "detailed"
+  
+  # Focus areas for review
+  focus:
+    - "code_quality"
+    - "security"
+    - "performance"
+    - "best_practices"
+    - "documentation"
+
+# AI model settings
+ai:
+  # Model to use for analysis
+  model: "gpt-4"
+  
+  # Temperature for AI responses (0.0 = focused, 1.0 = creative)
+  temperature: 0.1

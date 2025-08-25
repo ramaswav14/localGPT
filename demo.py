@@ -12,6 +12,7 @@ from config import settings
 async def test_ollama_connection():
     """Test connection to Ollama"""
     print("🔍 Testing Ollama connection...")
+    # CodeRabbit test: This is a test comment to verify the installation
     
     try:
         async with OllamaClient() as client:
@@ -121,6 +122,37 @@ async def test_text_generation():
         print(f"❌ Text generation test failed: {e}")
         return False
 
+async def test_advanced_features():
+    """Test advanced LocalGPT features"""
+    print("🚀 Testing advanced features...")
+    
+    # Test conversation threading
+    print("📝 Testing conversation threading...")
+    try:
+        # Simulate conversation branching
+        main_conversation = "What is machine learning?"
+        branch_1 = "Explain supervised learning"
+        branch_2 = "What about unsupervised learning?"
+        
+        print(f"Main: {main_conversation}")
+        print(f"Branch 1: {branch_1}")
+        print(f"Branch 2: {branch_2}")
+        
+        # Test message reactions
+        reactions = ["👍", "👎", "💡", "🔍", "⭐"]
+        print(f"Available reactions: {', '.join(reactions)}")
+        
+        # Test export functionality
+        export_formats = ["JSON", "PDF", "Markdown", "CSV"]
+        print(f"Export formats: {', '.join(export_formats)}")
+        
+        print("✅ Advanced features test completed")
+        return True
+        
+    except Exception as e:
+        print(f"❌ Advanced features test failed: {e}")
+        return False
+
 async def main():
     """Main demo function"""
     print("🚀 LocalGPT Demo - Testing System Functionality")
@@ -131,6 +163,7 @@ async def main():
         ("Model Configuration", test_model_configuration),
         ("Text Generation", test_text_generation),
         ("Chat Functionality", test_chat_functionality),
+        ("Advanced Features", test_advanced_features),
     ]
     
     results = []

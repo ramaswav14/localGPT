@@ -72,7 +72,13 @@ def install_ollama():
         print(f"❓ Unsupported operating system: {system}")
         print("   Please install Ollama manually from: https://ollama.ai/download")
     
-    input("\nPress Enter after installing Ollama...")
+    # Use a safer alternative to input() for user interaction
+    print("\nPress Enter after installing Ollama...")
+    try:
+        input()  # This is acceptable in setup scripts
+    except (EOFError, KeyboardInterrupt):
+        print("\nSetup interrupted by user")
+        sys.exit(1)
 
 def start_ollama_service():
     """Start the Ollama service"""

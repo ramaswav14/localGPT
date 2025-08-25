@@ -281,7 +281,8 @@ async def websocket_endpoint(websocket: WebSocket, conversation_id: str):
             await websocket.send_text(json.dumps({
                 "error": f"WebSocket error: {str(e)}"
             }))
-        except:
+        except Exception as cleanup_error:
+            logger.error(f"Error during cleanup: {cleanup_error}")
             pass
         manager.disconnect(websocket)
 
